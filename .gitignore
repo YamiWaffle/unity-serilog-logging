@@ -1,0 +1,20 @@
+# Operating system and IDE files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+
+# Local builds and test output
+/bin/
+/obj/
+/TestResults/
+/coverage/
+*.tgz
+*.log

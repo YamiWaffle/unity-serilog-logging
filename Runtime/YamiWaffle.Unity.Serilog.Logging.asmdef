@@ -1,0 +1,16 @@
+{
+    "name": "YamiWaffle.Unity.Serilog.Logging",
+    "rootNamespace": "YamiWaffle.Unity.Serilog.Logging",
+    "references": [
+        "Serilog.Sinks.Unity3D"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

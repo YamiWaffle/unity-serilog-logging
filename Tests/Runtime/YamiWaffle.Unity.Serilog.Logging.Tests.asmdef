@@ -1,0 +1,24 @@
+{
+    "name": "YamiWaffle.Unity.Serilog.Logging.Tests",
+    "rootNamespace": "YamiWaffle.Unity.Serilog.Logging.Tests",
+    "references": [
+        "UnityEditor.TestRunner",
+        "UnityEngine.TestRunner",
+        "YamiWaffle.Unity.Serilog.Logging"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Microsoft.Extensions.Logging.Abstractions.dll",
+        "nunit.framework.dll",
+        "Serilog.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

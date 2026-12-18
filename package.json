@@ -1,0 +1,24 @@
+{
+  "name": "io.yamiwaffle.unity.serilog-logging",
+  "displayName": "YamiWaffle Serilog Logging",
+  "version": "0.1.0",
+  "license": "MIT",
+  "unity": "6000.3",
+  "unityRelease": "29f1",
+  "description": "Use Microsoft.Extensions.Logging in Unity. Create category loggers from a shared factory, send structured messages to the Unity Console through Serilog, and adjust the minimum log level at runtime.",
+  "dependencies": {
+    "com.unity.test-framework": "1.6.0",
+    "com.serilog.sinks.unity3d": "3.0.0",
+    "org.nuget.serilog": "4.3.1",
+    "org.nuget.serilog.extensions.logging": "10.0.0"
+  },
+  "author": {
+    "name": "YamiWaffle"
+  },
+  "keywords": [
+    "logging",
+    "serilog",
+    "unity3d",
+    "microsoft.extensions.logging"
+  ]
+}
