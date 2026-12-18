@@ -33,10 +33,10 @@ Merge these entries into `scopedRegistries` in your project's `Packages/manifest
 
 ### Install via Git URL
 
-In **Window → Package Management → Package Manager**, select **+ → Install package from Git URL**. Copy the HTTPS URL from **Code** on the GitHub repository page, append `#v0.1.0`, then select **Install**. Replace `OWNER` and `REPOSITORY` below with the values from that URL.
+In **Window → Package Management → Package Manager**, select **+ → Install package from Git URL**. Paste the following URL and select **Install**.
 
 ```text
-https://github.com/OWNER/REPOSITORY.git#v0.1.0
+https://github.com/YamiWaffle/unity-serilog-logging.git#v0.1.0
 ```
 
 ### Install via project manifest
@@ -46,16 +46,16 @@ Alternatively, merge this entry into the existing `dependencies` object in `Pack
 ```json
 {
   "dependencies": {
-    "io.yamiwaffle.unity.serilog-logging": "https://github.com/OWNER/REPOSITORY.git#v0.1.0"
+    "io.yamiwaffle.unity.serilog-logging": "https://github.com/YamiWaffle/unity-serilog-logging.git#v0.1.0"
   }
 }
 ```
 
-Both Git methods pin version `0.1.0`. To upgrade, change the tag after `#` in the project manifest to the desired release.
+Both Git methods pin version `0.1.0`. To upgrade, change the tag after `#` in the project manifest to the desired [release](https://github.com/YamiWaffle/unity-serilog-logging/releases).
 
 ### Install from disk
 
-Download and extract the source archive for `v0.1.0` from GitHub Releases or use a local checkout. In Package Manager, select **+ → Install package from disk** and choose the `package.json` at the root of the extracted folder. If the package is already embedded in your project's `Packages/` folder, only the registry configuration is needed.
+Download and extract the [source archive for `v0.1.0`](https://github.com/YamiWaffle/unity-serilog-logging/archive/refs/tags/v0.1.0.zip) or use a local checkout. In Package Manager, select **+ → Install package from disk** and choose the `package.json` at the root of the extracted folder. If the package is already embedded in your project's `Packages/` folder, only the registry configuration is needed.
 
 ### Reference the assembly
 
@@ -98,7 +98,7 @@ The default minimum level is `Debug`. To see trace messages, set `LoggerUtility.
 - [Register a custom logger](Documentation~/index.md#register-a-custom-logger)
 - [Troubleshoot missing messages and assembly errors](Documentation~/index.md#troubleshooting)
 - [Run the package tests](Documentation~/index.md#run-the-package-tests)
-- [Change log](CHANGELOG.md)
+- [Change log](CHANGELOG.md) · [GitHub repository](https://github.com/YamiWaffle/unity-serilog-logging)
 
 ## License
 

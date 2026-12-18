@@ -117,7 +117,7 @@ public static class CombatLogging
 | Symptom | What to check |
 | --- | --- |
 | Package Manager cannot resolve a dependency | Check both registry URLs and scopes in the [installation steps](../README.md#installation). The scopes belong in the project's manifest. |
-| Package Manager cannot find a Git revision | Check that Git is available to the Editor and copy the full [Git URL](../README.md#install-via-git-url), including the `#v` version suffix. |
+| Package Manager cannot find a Git revision | Check that Git is available to the Editor and copy the full [Git URL](../README.md#install-via-git-url), including `#v0.1.0`. Check the [available tags](https://github.com/YamiWaffle/unity-serilog-logging/tags) when installing another version. |
 | The compiler reports an ambiguous ILogger | Use `Microsoft.Extensions.Logging.ILogger` explicitly when importing UnityEngine or Serilog. |
 | CreateLogger or LogInformation is missing | Import `Microsoft.Extensions.Logging` and check the assembly definition reference. If you override precompiled references, include `Microsoft.Extensions.Logging.Abstractions.dll`. |
 | An expected message is missing | Check the logger's enabled method, then check the Console severity toggles and search box. Both Critical and Error use Unity's Error toggle. |

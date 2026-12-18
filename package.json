@@ -13,12 +13,20 @@
     "org.nuget.serilog.extensions.logging": "10.0.0"
   },
   "author": {
-    "name": "YamiWaffle"
+    "name": "YamiWaffle",
+    "url": "https://github.com/YamiWaffle"
   },
   "keywords": [
     "logging",
     "serilog",
     "unity3d",
     "microsoft.extensions.logging"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YamiWaffle/unity-serilog-logging.git"
+  },
+  "documentationUrl": "https://github.com/YamiWaffle/unity-serilog-logging/blob/v0.1.0/Documentation~/index.md",
+  "changelogUrl": "https://github.com/YamiWaffle/unity-serilog-logging/blob/v0.1.0/CHANGELOG.md",
+  "licensesUrl": "https://github.com/YamiWaffle/unity-serilog-logging/blob/v0.1.0/LICENSE.md"
 }

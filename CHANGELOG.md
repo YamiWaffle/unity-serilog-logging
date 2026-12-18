@@ -1,6 +1,6 @@
 # Change log
 
-## 0.1.0 (unreleased)
+## [0.1.0](https://github.com/YamiWaffle/unity-serilog-logging/releases/tag/v0.1.0) — 2026-12-19
 
 ### Added
 
